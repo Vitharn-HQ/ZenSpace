@@ -1,4 +1,7 @@
 # ZenSpace | AI Spatial Audio
+
+> **Research prototype — not production ready.** Visual playback-state and mood selector only; no actual audio source, spatial audio or AI generation. Demonstration only; not a production service. Original feature descriptions below are aspirations rather than verified capabilities. See [audit notes](docs/AUDIT-2026-12-30.md).
+
 > A Vitarn-HQ Project Factory Production
 
 ![Wellness Dashboard](https://img.shields.io/badge/UI-Zen_Minimal-indigo)
