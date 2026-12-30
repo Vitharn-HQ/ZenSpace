@@ -7,7 +7,7 @@ function App() {
   const [activeMood, setActiveMood] = useState("Deep Focus");
 
   return (
-    <div className="min-h-screen bg-[#050505] text-slate-400 p-8 font-sans overflow-hidden flex flex-col">
+    <div className="min-h-screen bg-[#050505] text-slate-400 p-4 sm:p-8 font-sans overflow-hidden flex flex-col relative">
       {/* Immersive Background */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <motion.div 
@@ -22,7 +22,7 @@ function App() {
         ></motion.div>
       </div>
 
-      <header className="flex justify-between items-center mb-24 max-w-6xl mx-auto w-full relative z-10">
+      <header className="flex flex-col items-start sm:flex-row sm:items-center gap-4 justify-between mb-12 sm:mb-24 max-w-6xl mx-auto w-full relative z-10">
         <div className="flex items-center gap-3">
           <div className="w-12 h-12 bg-white/5 rounded-2xl flex items-center justify-center border border-white/10 backdrop-blur-xl">
             <Activity className="text-white" size={28} />
@@ -32,7 +32,7 @@ function App() {
             <p className="text-[10px] text-slate-500 uppercase tracking-widest font-bold">AI Spatial Soundscapes</p>
           </div>
         </div>
-        <div className="flex items-center gap-6">
+        <div className="flex flex-wrap items-center gap-3 sm:gap-6">
           <div className="flex items-center gap-2 text-xs font-bold text-slate-500">
             <Volume2 size={16} /> 80% Output
           </div>
@@ -63,7 +63,7 @@ function App() {
           <p className="text-xs text-slate-500 font-bold uppercase tracking-[0.4em]">Engine: Spatial Neural Audio v2</p>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 w-full">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-6 w-full">
           {[
             { name: 'Rainfall', icon: <Cloud /> },
             { name: 'White Noise', icon: <Wind /> },
@@ -73,7 +73,7 @@ function App() {
             <button 
               key={i}
               onClick={() => setActiveMood(mood.name)}
-              className={`p-8 rounded-[40px] border transition-all duration-500 flex flex-col items-center gap-4 ${
+              className={`p-4 sm:p-8 rounded-[40px] border transition-all duration-500 flex flex-col items-center gap-4 ${
                 activeMood === mood.name ? 'bg-white/10 border-white/20 text-white' : 'bg-white/2 border-white/5 hover:border-white/10'
               }`}
             >
@@ -86,8 +86,8 @@ function App() {
         </div>
       </main>
 
-      <footer className="mt-auto py-12 flex justify-between items-center text-[8px] font-bold text-slate-800 uppercase tracking-[0.4em] max-w-6xl mx-auto w-full relative z-10">
-        <div className="flex gap-8">
+      <footer className="mt-auto py-8 sm:py-12 flex flex-wrap gap-4 justify-between items-center text-[8px] font-bold text-slate-800 uppercase tracking-[0.4em] max-w-6xl mx-auto w-full relative z-10">
+        <div className="flex flex-wrap gap-3 sm:gap-8">
           <span className="flex items-center gap-2"><Coffee size={12} /> Focused Session: 45m</span>
           <span className="flex items-center gap-2"><Activity size={12} /> Neural Phase: Delta</span>
         </div>
